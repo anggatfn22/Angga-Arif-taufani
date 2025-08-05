@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog Angga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Blog Angga</h1>
+      <nav>
+        <ul id="menu">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Tentang</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+        <button id="toggleMenu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Selamat datang di blog saya!</h2>
+      <p>Berbagi cerita, pengalaman, dan inspirasi.</p>
+    </div>
+  </section>
+
+  <section class="posts container">
+    <article>
+      <h3>Postingan Pertama</h3>
+      <p>Ini adalah contoh postingan pertama saya. Blog ini akan berisi banyak cerita menarik. Nantikan ya!</p>
+    </article>
+    <article>
+      <h3>Perjalanan ke Donggondang</h3>
+      <p>Donggondang punya banyak cerita menarik. Salah satunya adalah perayaan HUT RI yang penuh semangat warga!</p>
+    </article>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Blog Angga. Dibuat dengan ♥</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: auto;
+}
+
+header {
+  background: crimson;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#toggleMenu {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.hero {
+  background: #eee;
+  padding: 50px 0;
+  text-align: center;
+}
+
+.posts {
+  padding: 30px 0;
+}
+
+.posts article {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+@media (min-width: 600px) {
+  nav ul {
+    display: block !important;
+  }
+
+  #toggleMenu {
+    display: none;
+  }
+}
+const toggleBtn = document.getElementById('toggleMenu');
+const menu = document.getElementById('menu');
+
+toggleBtn.addEventListener('click', () => {
+  menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+});
